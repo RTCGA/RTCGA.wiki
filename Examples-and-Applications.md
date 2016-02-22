@@ -1,8 +1,20 @@
 # Boxplots of logarithm of MET gene RNASeq expression for all cancer types
 
 ````{R}
+install.packages('devtools')
+devtools::install_github('RTCGA/RTCGA') # install RTCGA from github 
+library(RTCGA)
+installTCGA() # install data packages from github
+
+# load packages that are needed to munge data and visualize them
 library(ggplot2)
+library(dplyr)
+# if you don't have them then you should install them from CRAN
+# install.packages(c("ggplot2", "dplyr"))
+
+# load RTCGA.rnaseq package to vizualize RNASeq
 library(RTCGA.rnaseq)
+# perfrom plot
 expressionTCGA(ACC.rnaseq, BLCA.rnaseq, BRCA.rnaseq, 
 					 CESC.rnaseq, CHOL.rnaseq, COAD.rnaseq,
 					 COADREAD.rnaseq, DLBC.rnaseq, ESCA.rnaseq,
