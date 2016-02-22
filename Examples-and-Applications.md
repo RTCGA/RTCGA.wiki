@@ -4,8 +4,8 @@
 install.packages('devtools')
 devtools::install_github('RTCGA/RTCGA') # install RTCGA from github 
 library(RTCGA)
-installTCGA() # install data packages from github
-# you can install only RTCGA.rnaseq with installTCGA('RTCGA.rnaseq')
+installTCGA('RTCGA.rnaseq') # install data package from github
+# you can install all RTCGA data with installTCGA()
 
 # load packages that are needed to munge data and visualize them
 library(ggplot2)
